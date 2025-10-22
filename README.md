@@ -197,3 +197,4 @@ Next steps:
 - Complete Google Sheets integration (Task 8)
 - Implement sourcing bot scrapers (Tasks 9-10)
 - Add alert system and scheduling (Tasks 11-12)
+# SourcePilot
